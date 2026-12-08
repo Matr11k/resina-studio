@@ -36,6 +36,7 @@ jobs:
         run: |
           mkdir -p site/slicer
           cp index.html site/index.html
+          cp abrir.html site/abrir.html
           cp -r engine/dist/. site/slicer/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
